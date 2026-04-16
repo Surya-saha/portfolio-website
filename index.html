@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website- Easy Tutorial</title>
+    <link rel="stylesheet" href="style.css"/>
+    <script src="https://kit.fontawesome.com/2eda40620b.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="images/logo.png" class="logo"/>
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fas fa-times" onclick="closemenu()"></i>
+                </ul>
+                <i class="fas fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                Full Stack Web Developer
+                <h1>Hi, I'm <span>Surya <br> Saha</span> From India</h1>
+            </div>
+        </div>
+    </div>
+    <!-- ------------------------About----------------------------------- -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/user.png"/>
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>I am Surya Saha, a passionate and driven Computer Science student with a strong interest in 
+                        Artificial Intelligence, Full Stack Development, and Problem Solving. I enjoy building 
+                        real-world applications that combine intelligent systems with practical usability.
+                        I have hands-on experience in technologies like Java, JavaScript, along with 
+                        working knowledge of modern development stacks such as the MERN stack (MongoDB, Express.js, React, Node.js).
+                         I am particularly interested in designing scalable backend systems and integrating AI-driven 
+                         features into applications. I have developed impactful projects such as a Student 
+                         Depression Detection System, which uses machine learning techniques to analyze behavioral 
+                         patterns, and Wanderlust, a full-stack travel-based platform that demonstrates my ability 
+                         to build end-to-end applications. These projects reflect my focus on solving meaningful, 
+                         real-world problems. I am a quick learner who enjoys exploring new technologies, 
+                         improving coding efficiency, and collaborating in team environments.
+                          My goal is to continuously grow as a software engineer while contributing value through
+                         innovative and efficient solutions.</p>
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onClick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onClick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onClick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Web Development</span><br>HTML, CSS, JavaScript, MERN Stack</li>
+                            <li><span>AI / ML</span><br>Python, Machine Learning, Data Analysis, MLP Classifier, NLP</li>
+                            <li><span>Tools & Technologies</span><br>Git, GitHub, VS Code</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>2024 Smart India Hackathon</span><br>Developed an AI-based system to detect 
+                                deepfake images and videos using machine learning techniques. </li>
+                            <li><span>2023 Smart India Hackathon</span><br></li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2022-2026</span><br>Techno International New Town</li>
+                            <li><span>2020-2022</span><br>New Barrackpore Colony Boys' High School (H.S.)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- -------------------Services--------------- -->
+    <div id="services">
+        <div class="container">
+            <div class="sub-title">My Services</div>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Web Development</h2>
+                    <p>I am passionate about web development and enjoy building responsive, scalable, 
+                        and user-friendly web applications. I have experience working with the MERN stack, 
+                        including React.js for frontend development and Node.js with Express.js for backend
+                         services. I focus on writing clean, maintainable code and designing intuitive user 
+                         interfaces, along with developing efficient APIs to ensure smooth performance and 
+                         seamless user experience.
+                    </p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-crop"></i>
+                    <h2>Backend Development</h2>
+                    <p>I develop secure and efficient backend systems and REST APIs using Node.js and Express.js, 
+                        focusing on performance, scalability, and proper data handling.
+                    </p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-brands fa-app-store"></i>
+                    <h2>AI/ML Solutions</h2>
+                    <p>I have a strong interest in Artificial Intelligence and Machine Learning, 
+                        especially in solving real-world problems using data-driven approaches. 
+                        I have worked on projects like Student Depression Detection using ML concepts.
+                    </p>
+                    <a href="#">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!-- -------------------Portfolio ------------------- -->
+ <div id="portfolio">
+    <div class="container">
+        <div class="sub-title">My Work</div>
+        <div class="work-list">
+            <div class="work">
+                <img src="images/work-1.png">
+                <div class="layer">
+                    <h3>Wanderlust (Travel Platform)</h3>
+                    <p>Developed a full-stack travel web application using the MERN stack.
+                         The platform allows users to explore listings, add destinations, and manage 
+                         travel-related data with a smooth and user-friendly interface.</p>
+                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/work-2.png">
+                <div class="layer">
+                    <h3>Student Depression Detection System</h3>
+                    <p>Built an AI-based system to analyze student behavior and detect signs of depression
+                         using machine learning techniques. Focused on improving early detection through
+                          data-driven insights.</p>
+                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/work-3.png">
+                <div class="layer">
+                    <h3>Weather App</h3>
+                    <p>Developed a responsive weather application that provides real-time weather updates 
+                        based on user location or search. Integrated weather APIs to display temperature, 
+                        humidity, and forecast data with a clean and user-friendly interface.
+                        Technologies: HTML, CSS, JavaScript, API Integration (OpenWeather API)</p>
+                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="btn">See more</a>
+    </div>
+ </div>
+
+ <!-- --------------------------Contact----------------------- -->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fa-solid fa-paper-plane"></i>sahasurya353@gmail.com</p>
+                <p><i class="fa-solid fa-square-phone"></i>+91 9332272674</p>
+                <div class="social-icons">
+                    <a href=""><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.linkedin.com/in/surya-saha-a10579222"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://github.com/Surya-saha"><i class="fa-brands fa-github"></i></a>
+                    <a href=""><i class="fa-brands fa-instagram"></i></a>
+                </div>
+                <a href="images/my-cv.pdf" download class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form>
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>
+            Copyright @Surya. Made with <i class="fa-solid fa-heart"></i> By Easy Tutorial
+        </p>
+    </div>
+</div>
+
+
+
+
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+        function opentab(tabname){
+            for(tablink of tablinks){
+                tablink.classList.remove("active-link");
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    </script>
+
+    <script>
+        var sidemenu = document.getElementById("sidemenu");
+        function openmenu(){
+            sidemenu.style.right = "0";
+        }
+        function closemenu(){
+            sidemenu.style.right = "-200px";
+        }
+    </script>
+
+</body>
+</html>
